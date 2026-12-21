@@ -150,4 +150,4 @@ pdf-toolkit/
 
 ## License
 
-This project uses open-source dependencies under their respective licenses (`pdf-lib`: MIT, `pdfjs-dist`: Apache-2.0, `fflate`: MIT). Update this section with your chosen repository license (e.g., MIT) once a `LICENSE` file is added.
+This project under the [MIT License](LICENSE) uses open-source dependencies under their respective licenses (`pdf-lib`: MIT, `pdfjs-dist`: Apache-2.0, `fflate`: MIT)
