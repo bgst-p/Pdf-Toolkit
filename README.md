@@ -4,8 +4,6 @@ A fast, privacy-first **PDF & Image-to-PDF** workbench that runs **100% locally 
 
 **Live Demo:** [pdftoolkitwebworker.netlify.app/](https://pdftoolkitwebworker.netlify.app/) 
 
----
-
 ## Features
 
 ### Unified Workspace (PDF + Images)
@@ -44,7 +42,6 @@ A fast, privacy-first **PDF & Image-to-PDF** workbench that runs **100% locally 
 - **Non-blocking Web Worker** — source buffers are transferred once into worker memory so reordering, rotating, and exporting remain responsive without re-transferring large files.
 - **Navigation guard** — `beforeNavigate` prompts a confirmation modal before leaving or reloading while files are loaded in memory.
 
----
 
 ## Tech Stack
 
@@ -55,7 +52,6 @@ A fast, privacy-first **PDF & Image-to-PDF** workbench that runs **100% locally 
 - **[pdfjs-dist](https://www.npmjs.com/package/pdfjs-dist)** (`Apache-2.0`) — local PDF thumbnail rendering onto `<canvas>`
 - **[fflate](https://www.npmjs.com/package/fflate)** (`MIT`) — fast client-side ZIP archiving
 
----
 
 ## Getting Started
 
@@ -103,8 +99,6 @@ npm run build
 npm run preview
 ```
 
----
-
 ## Project Structure
 
 ```text
@@ -137,16 +131,12 @@ pdf-toolkit/
 └── vite.config.ts
 ```
 
----
-
 ## Notes & Current Limitations
 
 - **Encrypted / password-protected PDFs** are not supported yet.
 - **GIF files** embed only the first rendered frame.
 - **Subpath deployments** (e.g., GitHub Pages at `/pdf-toolkit/`): update `pdfjsLib.GlobalWorkerOptions.workerSrc` in `src/lib/utils/pdfPreview.ts` to prefix the base path instead of `/pdf.worker.min.mjs`.
 - **Memory usage**: all processing runs inside browser memory, so very large multi-hundred-MB files depend on device RAM.
-
----
 
 ## License
 
